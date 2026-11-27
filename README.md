@@ -5,7 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:badolhossain056@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=github&logoColor=white)]([https://your-portfolio-link.com](https://onemarketers.com/freelancers/103))
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=github&logoColor=white)](https://onemarketers.com/freelancers/103)
 
 <p align="center">
   <em>Helping B2B companies, agencies, and SaaS teams build predictable pipelines through targeted research, high-converting cold outreach, automated email sequences, and clean CRM workflows.</em>
